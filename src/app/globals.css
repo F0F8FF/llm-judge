@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: hsl(222 47% 5%);
+  --color-surface: hsl(222 40% 8%);
+  --color-surface-2: hsl(222 36% 11%);
+  --color-border: hsl(222 30% 18%);
+  --color-foreground: hsl(210 40% 96%);
+  --color-muted: hsl(215 20% 62%);
+  --color-primary: hsl(38 92% 56%);
+  --color-accent: hsl(190 90% 50%);
+  --color-success: hsl(160 84% 45%);
+  --color-danger: hsl(0 72% 58%);
+
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --radius: 0.65rem;
+}
+
+* {
+  border-color: var(--color-border);
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background:
+    radial-gradient(1100px 600px at 85% -10%, hsl(38 92% 56% / 0.09), transparent),
+    radial-gradient(800px 500px at -5% 0%, hsl(190 90% 50% / 0.06), transparent),
+    var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: hsl(38 92% 56% / 0.25);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-border) transparent;
+}
+*::-webkit-scrollbar {
+  width: 8px;
+}
+*::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 9999px;
+}
